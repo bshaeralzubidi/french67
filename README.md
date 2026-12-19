@@ -4,7 +4,7 @@
 
 **▶ [Open the app](https://bshaeralzubidi.github.io/french/)**
 
-![French 5000 home screen](docs/screenshot.png)
+![French 5000 home screen](screenshot.png)
 
 ## What you get
 
@@ -42,10 +42,11 @@ Your progress is saved in your browser. Use **Path → Export my progress** to b
 ## Develop
 
 ```
-src/            style.css, app1-4.js, data.json
-build.py        python3 build.py  →  regenerates index.html
+style.css, app1.js ... app4.js   the app (plain JavaScript, no dependencies)
+data.json                        words, verbs, texts, exercises
+build.py                         python3 build.py  ->  regenerates index.html
 ```
-No dependencies or build tools beyond Python 3. Contributions and corrections are welcome.
+Contributions and corrections are welcome.
 
 ## Credits and licence
 
@@ -54,5 +55,5 @@ No dependencies or build tools beyond Python 3. Contributions and corrections ar
 | Word list and frequencies | Lexique 3.83, via linguafolks.com | CC BY-SA 4.0 |
 | Pronunciations | Wiktionary | CC BY-SA |
 | Gender, parts of speech, verb forms | Lefff lexicon | see Lefff licence |
-| Data (`src/data.json`) and built page | derived from the above | **CC BY-SA 4.0** |
-| Code (`src/*.js`, `src/style.css`, `build.py`) | this project | **MIT** |
+| Data (`data.json`) and built page | derived from the above | **CC BY-SA 4.0** |
+| Code (`app1-4.js`, `style.css`, `build.py`) | this project | **MIT** |
