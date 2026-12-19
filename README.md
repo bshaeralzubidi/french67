@@ -2,7 +2,7 @@
 
 **Learn the 5,000 most common French words at your own pace.** A free, single-page study app with 7 units, 154 short lessons, spaced-repetition flashcards, audio and a speaking lab. No account, no install, no tracking.
 
-**▶ [Open the app](https://bshaeralzubidi.github.io/french6767/)**
+**▶ [Open the app](https://bshaeralzubidi.github.io/french67/)**
 
 ![French 5000 home screen](screenshot.png)
 
